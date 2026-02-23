@@ -1,6 +1,6 @@
 # Hi 👋 I'm Ziad Mohamed Saad
 
-🚀 Backend Developer specialized in building secure and scalable RESTful APIs.
+Backend Developer specialized in building secure and scalable RESTful APIs.
 
 I enjoy designing clean architecture, implementing authentication systems,  
 and building role-based access control using Laravel.
