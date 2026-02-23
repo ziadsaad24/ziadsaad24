@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi 👋 I'm Ziad Mohamed Saad
 
-<!--
-**ziadsaad24/ziadsaad24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Backend Developer specialized in building secure and scalable RESTful APIs.
 
-Here are some ideas to get you started:
+I enjoy designing clean architecture, implementing authentication systems,  
+and building role-based access control using Laravel.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠 Tech Stack
+
+- 💻 PHP
+- ⚡ Laravel
+- 🗄 MySQL
+- 🔐 Authentication & Authorization
+- 🔄 RESTful API Development
+
+---
+
+## 📌 Featured Skills
+
+- API Development
+- Role & Permission Systems (Spatie)
+- Input Validation & Error Handling
+- MVC Architecture
+- Database Design
+
+---
+
+## 📫 Connect With Me
+
+- 💼 LinkedIn: https://www.linkedin.com/in/ziad-saad24/
+- 📧 Email: ziko-saad2009@hotmail.com
